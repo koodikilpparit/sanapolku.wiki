@@ -26,6 +26,8 @@ Kun toteutus on valmis, luodaan tiketistä pull request (PR). Tämä onnistuu si
 * Lisää kuvaava otsikko ja lyhyt kuvaus mitä muutoksia tiketillä on tehty ja mitä muita mahdollisia huomionarvoisia asioita siihen liittyy. Linkkaa tiketti mukaan kuvaukseen (Closes #tiketin-numero). 
 * Merkkaa itsesi Assignee kohtaan ja katselmoijaksi joku toinen tiimiläinen 
 * Tsekkaa, että tiketti, jonka PR toteuttaa, on linkattuna Development kohdassa 
+* Varmista, että kuvassa näkyvässä valikossa on valittuna Squash and merge
+![image](https://github.com/user-attachments/assets/1006c8c3-5345-40ba-9dfb-9b246fc57fe4)
 * Siirrä tiketti In Review-vaiheelle 
 * PR mergetään vasta kun muutokset ja mahdolliset korjaukset on hyväksytty sekä putket ajautuvat onnistuneesti. Assignee hoitaa mergeämisen. 
 * Kun PR on mergetty, tiketin pitäisi siirtyä automaattisesti Done-vaiheelle 
