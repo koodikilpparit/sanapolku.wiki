@@ -1,4 +1,4 @@
-# Prettier käyttöohjeet
+# Prettier-käyttöohjeet
 
 [Prettier](https://prettier.io/docs/en/) formatoi koodin nätimpään ja helpommin luettavaan muotoon. Sen voi ottaa käyttöön suorittamalla kerran `npm install`. Formatteria voi käyttää komentorivillä `npm run format`, tai automaattisesti kun muokkauksia tallennetaan:
 
