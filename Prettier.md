@@ -14,4 +14,4 @@
 
 5. Testaa formatointia tekemällä muutoksia ja painamalla `Ctrl + S`
 
-Huom! Jos asennettuna/käytössä on joku muu formatteri, niin se kannattaa disabloida!
+Huom! Jos asennettuna/käytössä on joku muu formatteri, niin se kannattaa disabloida! Näköjään joskus siitä voi tulla ihmeellistä sotkua, vaikka Prettier olisikin defaultina.
