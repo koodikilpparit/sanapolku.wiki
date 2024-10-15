@@ -6,8 +6,4 @@ Projektin koodaussäännöt ovat tiedostossa `.eslintrc`. Niitä voidaan muokata
 
 Huom! no-unused-vars testaa, että jokaista muuttujaa aina käytetään. Jos jossain tilanteessa muuttuja jätetään tarkoituksella käyttämättä, niin errorin voi kiertää merkkaamalla muuttujan tyylillä `_event`.
 
-Tässä projektissa on käytössä [pre-commit hook](https://typicode.github.io/husky/), jolla ESLint suoritetaan ennen jokaista committausta. Siinä tarkistetaan kaikki JavaScript-tiedostot, jotka on lisätty `git add`-komennolla. `git commit` aktivoi tarkistuksen, ja jos siinä tulee ilmi virheitä, niin commit blockataan. Tällöin virheet on korjattava ja commit tehtävä uudelleen. Jos virheitä ei löydy, tai commitissa ei ole JavaScript-tiedostoja, niin commit menee läpi. Tarkastus päästää varoitukset läpi, mutta nekin on hyvä korjata, jos mahdollista.
-
-# TODO: Code formatter
-
-TODO: Jonkun code formatterin ohjeet
+Tässä projektissa on käytössä Linting workflow, jossa ESLint suoritetaan jokaisessa pull requestissa. Jos tarkastuksessa tulee ilmi virheitä, niin ne on korjattava ennen kuin pull requestin voi mergetä.
